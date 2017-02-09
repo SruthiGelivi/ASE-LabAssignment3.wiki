@@ -7,6 +7,10 @@ Login WireFrame:
 
 ![Login WireFrame](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/loginpage_wireframe.png)
 
+Home WireFrame:
+
+![Home WireFrame](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/Home_Page.png)
+
 Login Page:
 
 ![Login page](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/Facebooklogin.png)
