@@ -1,0 +1,19 @@
+Lab Assignment 3:
+
+Created wireframe for login and home pages, created a login page with login button along with facebook login, created mashup webpage using Google speech to text API and Alchemy API.
+
+
+Login WireFrame:
+
+![Login WireFrame](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/loginpage_wireframe.png)
+
+Login Page:
+
+![Login page](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/Facebooklogin.png)
+
+
+![Login using FB](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/login_fbcont.png)
+
+Home Page:
+
+![Home page](https://github.com/SruthiGelivi/ASE-LabAssignment3/blob/master/Documentation/homepage.png)
