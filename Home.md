@@ -1,6 +1,6 @@
 Lab Assignment 3:
 
-Created wireframe for login and home pages, created a login page with login button along with facebook login, created mashup webpage using Google speech to text API and Alchemy API.
+Created wireframe for login and home pages, created a login page with login button along with facebook login using facebook API, created mashup webpage using Google speech to text API and Alchemy API.
 
 
 **Login WireFrame:**
